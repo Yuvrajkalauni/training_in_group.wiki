@@ -1,1 +1,1 @@
-This is for home page
+This is for home page for the new wiki.
